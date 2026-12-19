@@ -159,6 +159,13 @@ ENV/
 env.bak/
 venv.bak/
 
+# Generated project data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/benchmark/
+
 # Conda environments
 conda-meta/
 
